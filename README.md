@@ -12,7 +12,7 @@
 |---|---|---|
 | [stm32-temperature-monitor](https://github.com/taozi-666/stm32-temperature-monitor) | 温度采集 + OLED 显示 + 串口上报，含中值/滑动平均滤波 | ✅ 完成 |
 | [stm32-motor-pid](https://github.com/taozi-666/stm32-motor-pid) | 直流电机编码器四倍频测速 + 位置式 PID 闭环调速 | 🚧 进行中 |
-| [TAO](https://github.com/taozi-666/TAO) | 轻量 Web 应用：创建 / 编辑 / 分享个人页（Node + 静态前端） | ✅ 已部署 |
+| [cyber-biography-webapp](https://github.com/taozi-666/cyber-biography-webapp) | 轻量 Web 应用：创建 / 编辑 / 分享个人页（Node + 静态前端 + Docker 部署） | ✅ 已部署 |
 
 ---
 
