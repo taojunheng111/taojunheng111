@@ -11,8 +11,8 @@
 
 | 项目 | 内容 | 状态 |
 |---|---|---|
-| [stm32-temperature-monitor](https://github.com/taozi-666/stm32-temperature-monitor) | 温度监测仪：NTC 采集 + OLED 实时曲线 + 两级报警 + 舵机指针，含 Proteus 原理图 / PCB 与完整调试记录 | ✅ 完成 |
-| [cyber-biography-webapp](https://github.com/taozi-666/cyber-biography-webapp) | 轻量 Web 应用：创建 / 编辑 / 分享个人页（Node + 静态前端 + Docker 部署） | ✅ 已部署 |
+| [stm32-temperature-monitor](https://github.com/taojunheng111/stm32-temperature-monitor) | 温度监测仪：NTC 采集 + OLED 实时曲线 + 两级报警 + 舵机指针，含 Proteus 原理图 / PCB 与完整调试记录 | ✅ 完成 |
+| [cyber-biography-webapp](https://github.com/taojunheng111/cyber-biography-webapp) | 轻量 Web 应用：创建 / 编辑 / 分享个人页（Node + 静态前端 + Docker 部署） | ✅ 已部署 |
 
 > 另一个 STM32 项目「智能温控风扇」：DRV8833 驱动直流电机、PWM 四档调速、温度分档自动调风，代码在本地，整理后上传。
 
